@@ -17,6 +17,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Gauss_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_PPK12GaussPistol</li>
@@ -105,6 +106,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Gauss_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_M72GaussRifle</li>
@@ -194,6 +196,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Gauss_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_GaussMinigun</li>
@@ -277,6 +280,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Gauss_Weapons_Manufacturing</li>
                 <li>FCP_Research_Blueprint_GaussSniperRifle</li>

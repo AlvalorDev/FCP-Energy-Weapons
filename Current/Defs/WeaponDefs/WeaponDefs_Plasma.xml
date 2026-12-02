@@ -21,6 +21,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Plasma_Pistol</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_PlasmaPistol</li>
@@ -114,6 +115,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Plasma_Rifle</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_PlasmaRifle</li>
@@ -207,6 +209,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Multiplas_Rifle</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_MultiplasRifle</li>
@@ -307,6 +310,7 @@
 		<equippedAngleOffset>45</equippedAngleOffset>
 		<soundInteract>FCP_Sound_Interact_Plasma_Rifle</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_PlasmaCaster</li>
@@ -409,6 +413,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Plasma_Defender</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_PlasmaDefender</li>
@@ -502,6 +507,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Plasma_Rifle</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_PlasmaCasterMkI</li>
@@ -603,6 +609,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Plasma_Pistol</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_Glock86PlasmaPistol</li>
@@ -696,6 +703,7 @@
 		</graphicData>
 		<soundInteract>FCP_Sound_Interact_Plasma_Rifle</soundInteract>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_P94PlasmaRifle</li>
@@ -893,6 +901,7 @@
 			<Gold>15</Gold>
 		</costList>
 		<recipeMaker MayRequire="Rick.FCP.Wastelanders">
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisites>
 				<li>FCP_Research_Plasma_Weapons_Manufacturing</li>
 				<li>FCP_Research_Blueprint_PlasmaMachineGun</li>

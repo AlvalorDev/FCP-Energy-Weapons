@@ -17,6 +17,7 @@
         </graphicData>
         <soundInteract>Interact_Autopistol</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Energy_Based_Weaponry</li>
                 <li>FCP_Research_Blueprint_FlamerMkI</li>
@@ -126,6 +127,7 @@
         <equippedAngleOffset>45</equippedAngleOffset>
         <soundInteract>Interact_Autopistol</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Energy_Based_Weaponry</li>
                 <li>FCP_Research_Blueprint_FlamerMkII</li>

@@ -17,6 +17,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_Pistol</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_LaserPistol</li>
@@ -109,6 +110,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_LaserRifle</li>
@@ -201,6 +203,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Tri_Beam_Laser_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_TriBeamLaserRifle</li>
@@ -295,6 +298,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_GatlingLaser</li>
@@ -399,6 +403,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_RCW</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_LaserRCW</li>
@@ -493,6 +498,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Recharger_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_RechargerRifle</li>
@@ -582,6 +588,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Recharger_Pistol</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_RechargerPistol</li>
@@ -750,6 +757,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_GatlingLaserMkI</li>
@@ -854,6 +862,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_LaserCarbine</li>
@@ -1194,6 +1203,7 @@
         </graphicData>
         <soundInteract>FCP_Sound_Interact_Laser_Pistol</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Laser_Weapon_Manufacturing</li>
                 <li>FCP_Research_Blueprint_Wattz1000LaserPistol</li>
