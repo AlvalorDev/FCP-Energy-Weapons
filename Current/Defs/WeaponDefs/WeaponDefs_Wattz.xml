@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef Name="FCP_Wattz_Rifle_Base" ParentName="FCP_Machining_Gun_Base" Abstract="True">
+        <soundInteract>FCP_Sound_Interact_Laser_Rifle</soundInteract>
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Rare</rarity>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="FCP.Core.DeathEffectModExtension">
+                <effectChance>0.25</effectChance>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef Name="FCP_Gun_Wattz_Laser_Base" ParentName="FCP_Wattz_Rifle_Base" Abstract="True">
+        <description>A long focusing barrel and a finely ground lens keep this Wattz rifle accurate at a distance. The capacitor needs time to recharge between shots, leaving the shooter vulnerable at close range.</description>
+        <statBases>
+            <MarketValue>1450</MarketValue>
+            <Mass>4.1</Mass>
+            <AccuracyTouch>0.48</AccuracyTouch>
+            <AccuracyShort>0.65</AccuracyShort>
+            <AccuracyMedium>0.79</AccuracyMedium>
+            <AccuracyLong>0.84</AccuracyLong>
+            <RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>FCP_Beam_Laser_S</defaultProjectile>
+                <warmupTime>1.45</warmupTime>
+                <range>34.5</range>
+                <soundCast>FCP_Sound_Shot_Wattz_Laser</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Gun_Wattz_Laser_Base">
+        <defName>FCP_Gun_Wattz_Laser</defName>
+        <label>Wattz Marksman Laser Rifle</label>
+        <graphicData>
+            <texPath>Things/Weapons/Laser/FCP_Gun_Wattz_Laser</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.2, 1.2)</drawSize>
+        </graphicData>
+        <weaponTags Inherit="False">
+            <li>FCP_Energy_Weapon</li>
+            <li>FCP_Laser_Weapon</li>
+        </weaponTags>
+        <thingSetMakerTags>
+            <li>RewardStandardLowFreq</li>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
+            <researchPrerequisites>
+                <li>FCP_Research_Laser_Weapon_Manufacturing</li>
+                <li>FCP_Research_Blueprint_LaserRifle</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+            <recipeUsers>
+                <li>FCP_Production_Complex_Weapons_Workbench</li>
+                <li>TableMachining</li>
+            </recipeUsers>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>40000</WorkToMake>
+        </statBases>
+        <costList>
+            <Steel>45</Steel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+    </ThingDef>
+    <ThingDef Name="FCP_Gun_Wattz_Laser_Auto_Base" ParentName="FCP_Wattz_Rifle_Base" Abstract="True">
+        <description>This compact Wattz rifle fires four rapid pulses from a single capacitor charge. Its short barrel handles well indoors, but the beam spreads quickly beyond close range.</description>
+        <statBases>
+            <MarketValue>1350</MarketValue>
+            <Mass>3.5</Mass>
+            <AccuracyTouch>0.83</AccuracyTouch>
+            <AccuracyShort>0.79</AccuracyShort>
+            <AccuracyMedium>0.64</AccuracyMedium>
+            <AccuracyLong>0.42</AccuracyLong>
+            <RangedWeapon_Cooldown>1.9</RangedWeapon_Cooldown>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>FCP_Beam_Laser</defaultProjectile>
+                <warmupTime>1.15</warmupTime>
+                <range>18.5</range>
+                <soundCast>FCP_Sound_Shot_Wattz_Laser</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+                <burstShotCount>4</burstShotCount>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+            </li>
+        </verbs>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Gun_Wattz_Laser_Auto_Base">
+        <defName>FCP_Gun_Wattz_Laser_Auto</defName>
+        <label>Wattz Automatic Laser Rifle</label>
+        <graphicData>
+            <texPath>Things/Weapons/Laser/FCP_Gun_Wattz_Laser_Auto</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(1.2, 1.2)</drawSize>
+        </graphicData>
+        <weaponTags Inherit="False">
+            <li>FCP_Energy_Weapon</li>
+            <li>FCP_Laser_Weapon</li>
+        </weaponTags>
+        <thingSetMakerTags>
+            <li>RewardStandardLowFreq</li>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
+            <researchPrerequisites>
+                <li>FCP_Research_Laser_Weapon_Manufacturing</li>
+                <li>FCP_Research_Blueprint_LaserRCW</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+            <recipeUsers>
+                <li>FCP_Production_Complex_Weapons_Workbench</li>
+                <li>TableMachining</li>
+            </recipeUsers>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>40000</WorkToMake>
+        </statBases>
+        <costList>
+            <Steel>45</Steel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+    </ThingDef>
+</Defs>

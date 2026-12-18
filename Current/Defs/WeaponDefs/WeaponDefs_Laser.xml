@@ -896,6 +896,7 @@
         <weaponTags>
             <li>FCP_Energy_Weapon</li>
             <li>FCP_Laser_Weapon</li>
+            <li>FCP_Laser_Carbine</li>
         </weaponTags>
         <weaponClasses>
             <li>RangedLight</li>
